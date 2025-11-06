@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Paracetamol Info + Feedback</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f6f8;
+      padding: 20px;
+    }
+
+    img {
+      width: 300px;
+      margin: 20px 0;
+    }
+
+    button {
+      margin: 10px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+      color: white;
+      background-color: #4CAF50;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    #stopBtn {
+      background-color: #e74c3c;
+    }
+
+    #stopBtn:hover {
+      background-color: #c0392b;
+    }
+
+    #subtitles {
+      margin-top: 20px;
+      font-size: 17px;
+      color: #333;
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      width: 70%;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .feedback-section {
+      margin-top: 40px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    #responseMsg {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>💊 Paracetamol Information</h2>
+  <img src="paracetamol.jpg" alt="Paracetamol Tablet">
+
+  <p><strong>Select Language to Hear Information:</strong></p>
+  <button onclick="playVoice('en')">English</button>
+  <button onclick="playVoice('hi')">Hindi</button>
+  <button onclick="playVoice('mr')">Marathi</button>
+  <button id="stopBtn" onclick="stopVoice()">Stop Voice</button>
+
+  <div id="subtitles"></div>
+
+  <!-- Feedback Section -->
+  <div class="feedback-section">
+    <h3>📝 Send Feedback</h3>
+    <input type="text" id="name" placeholder="Your Name" />
+    <input type="email" id="email" placeholder="Your Email" />
+    <textarea id="message" rows="4" placeholder="Your Feedback..."></textarea>
+    <button onclick="sendFeedback()">Send Feedback</button>
+    <p id="responseMsg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

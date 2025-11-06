@@ -1,0 +1,10 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore secret keys
+.env
+.env.local
+.env.production
+
+# Ignore logs
+*.log
